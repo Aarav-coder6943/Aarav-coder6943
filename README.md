@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hey, I'm Aarav 👋<br><br>🚀 High school student | AI & ML enthusiast | Builder | Creative technologist<br><br>I love building things that sit at the intersection of:<br>- 🤖 Artificial Intelligence<br>- 👁️ Computer Vision<br>- 🎬 Creative Coding<br>- 🌐 Full Stack Development<br>- 🧠 Human-centered technology<br><br>Currently exploring how software, AI, and design can turn weird ideas into real products.<br><br>---<br><br>## 🛠️ What I Build<br><br>I enjoy creating projects that are:<br>- practical<br>- experimental<br>- cinematic<br>- slightly unhinged<br><br>Some things I've worked on:<br>- 🚗 Driver Drowsiness Detection System<br>- 🥁 AI-powered Air Drums using Hand Tracking<br>- 🌿 Smart Waste Segregation AI<br>- 🔍 Real-time OCR + QR/Barcode Generator<br>- 🎬 Procedural Cinematic Video Generators<br>- 🤖 AI assistants & automation systems<br><br>---<br><br>## ⚡ Tech Stack<br><br>### Languages<br><br>Python • Java • HTML • CSS • SQL<br><br><br>### AI / ML<br><br>OpenCV • MediaPipe • Scikit-learn • Ollama • Computer Vision<br><br><br>### Development<br><br>Flask • Git • REST APIs • Automation • UI/UX<br><br><br>### Creative Tools<br><br>MoviePy • PIL • Pygame • Procedural Animation<br><br><br>---<br><br>## 🌱 Currently Learning<br><br>- Deep Learning<br>- Advanced AI systems<br>- Embedded AI + Raspberry Pi<br>- Human-AI interaction<br>- Scalable backend systems<br><br>---<br><br>## 🎯 Goals<br><br>- Build impactful AI products<br>- Contribute to open source<br>- Create tech that actually feels human<br>- Keep experimenting with absurd ideas until they somehow work<br><br>---<br><br>## 📈 GitHub Stats<br><br>> “Most of my projects start with:<br>> ‘wait... this would actually be kinda cool.’”<br><br>---<br><br>## ☕ Fun Facts<br><br>- 🎸 Learning guitar<br>- 🧠 Loves overengineering side projects<br>- ⚡ Runs on curiosity and random 2 AM ideas<br>- 🥭 Probably eating mangoes while debugging something<br><br>---<br><br>## 📫 Connect With Me<br><br>- GitHub: https://github.com/Aarav-coder6943<br>- LinkedIn: https://www.linkedin.com/in/aarav-arora-aarava6943/<br><br>---<br><br># Thanks for visiting ⭐<br>If any project interests you, feel free to explore the repos or connect!
 
-<!--
-**Aarav-coder6943/Aarav-coder6943** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aarav Arora) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mighty.brain1208@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Aarav-coder6943&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Aarav-coder6943&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Aarav-coder6943&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Aarav-coder6943&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
